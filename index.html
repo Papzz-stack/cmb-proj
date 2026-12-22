@@ -1,82 +1,65 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <title>Papa's Tech Lab</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <!-- HEADER -->
-         <header>
-            <h1>Papa's Tech Lab</h1>
-            <p><em>Engineering Tomorrow, Today!</em></p>
-            <nav>
-                <a href="#Home">Home</a>
-                <a href="#About">About</a>
-                <a href="#Projects">Projects</a>    
-                <a href="#Contact">Contact</a>
-            </nav>
-         </header>
-        
-         <!-- WELCOME SECTION -->
-            <section id="about">
-                <h2>Welcome to My Tech World!</h2>
-                <p> Welcome to Papa's Tech Lab, where creativity meets engineering. Explore my journey through coding, mechanical design, and technology.</p>
-<a href="#projects" class="btn">Explore My Projects</a>
-            </section>           
+<html>
+    <title>Papa's Tech Lab</title>
+    <link rel="stylesheet" href="style.css">
 
-           <section id="projects">
-            <article>
-                <h3> Web Development</h3>
-                <p> I create websites using<br>HTML and CSS.</p>
+    <body>
+        <header>
+            <h1>Papa's Tech Lab</h1>
+        <p><em>Engineering Tomorrow, Today</em></p>
+        <nav>
+            <a href="Home">Home</a>
+            <a href="About">About</a>
+            <a href="Contact">Contact</a>
+            <a href="Projects">Projects</a>                                      
+        </nav>
+        </header>
+
+        <main>
+            <h2>Welcome To My Tech World</h2>
+            <p>Welcome to Papa's Tech Lab!, where creativity meets engineering. Explore my journey through coding, mechanical design, and technology.</p>
+            <button class="button" onclick="window.location.href='Projects'">Explore My Projects</button>
+
+            <article> 
+                <div class="card1">Card 1</div>
+                <h3>Web Development</h3>
+                <p> I create websites using<br>HTML, CSS, and basic JavaScript.</p>
             </article>
 
-<article>
-    <h3> My Technical Skills</h3>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript Basics</li>
-        <li>Mechanical Design</li>
-        <li>3D Modelling</li>
-    </ul>
-</article>
+            <article> 
+                <div class="card2">Card 2</div>
+                <h3>My Technical Skills</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript Basics</li>
+                    <li>Mechanical Design</li>
+                    <li>3D Modelling</li>
+                    </ul>   
+            </article>
 
             <aside>
+                <div class="card3">Card 3</div>
                 <h3>Mechanical<br>Engineering</h3>
-                <p> I enjoy designing machines<br>and learning<br>mechanical systems work.</p>
+                <p> I enjoy designing machines<br>and learning<br>how mechanical systems work.</p>
             </aside>
 
             <aside>
-                <h3> 3D Modelling</h3>
-                <p> I use Blender to create and<br>design 3D objects.</p>
+                <div class="card4">Card 4</div>
+                <h3>3D Modelling</h3>
+                <p>I use Blender to create and design 3D objects.</p>
             </aside>
-           </section> 
+        </main>
 
-       <section class="contact" id="contact">
-
+        <!-- Footer Section -->
         <h2>Contact Me</h2>
-        
-        <form>
+        <textarea placeholder="Name">Name</textarea>
+        <textarea placeholder="Email">Email</textarea>
+        <textarea placeholder="Message">Message</textarea>
+        <button class="button" onclick="window.location.href='Contact'">Submit</button>
 
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" required>      
-
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
-
-            <label for="message">Message:</label>
-            <textarea id="message" name="message" required></textarea>
-
-
-            <button type="submit">Send Message</button>
-
-
-        </form>
-       </section>
-       
-       <footer>
-        <p>&copy; 2026 Papa's Tech Lab. All rights reserved.</p>
-        <p>Designed by Papa</p>
-       </footer>
+        <footer>
+            <p>&copy; 2026 Papa's Tech Lab. All rights reserved.</p>
+        </footer>
     </body>
-</html>
+</html>  
